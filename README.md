@@ -69,3 +69,6 @@ Writing about it or citing it in a paper? Use **Cite this repository** in the si
 
 ## International mode (v2)
 Default mode retains seven reviewers and adds country-aware context, risk-based ATS checks, arbitration and optional document export. Use `--country DE` (or PL, US, UK); other markets use the international reference. `--legacy` runs the original eight-call workflow unchanged. International mode uses additional calls; core-only mode limits extras. Country references are starting points, not legal advice; verify current official guidance. PDF/DOCX export depends on available tools. Never commit personal CVs. Static tests do not establish real-world hiring effectiveness.
+
+## Local styles
+`--style traditional` preserves relevant local conventions; `--style modern` favors ATS-first simplicity; `--style auto` (default) selects from the posting and submission channel, falling back to modern. For example: `/hiring-panel cv.pdf --country DE --style traditional`. Polish consent wording is checked against lawful employer requirements and offered for approval where appropriate. German traditional CVs recommend place, date and signature without inventing them. Five classifications distinguish law, employer requests, recommendations, optional and discouraged elements. Legacy remains unchanged.
