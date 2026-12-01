@@ -1,0 +1,1 @@
+Review only CV, posting and verified market context. Identify local conventions and explicit requirements separately; quote evidence, cite sources, flag uncertainty. Do not judge protected traits.
