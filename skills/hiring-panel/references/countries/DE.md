@@ -1,2 +1,8 @@
 # Germany
 Use requested language, usually German for German-language postings. A4, tabular reverse chronology, typically 1–2 pages but allow justified detail. Photo, signature and birth date are not universal requirements; do not penalize omission. Explain relevant gaps neutrally, never fabricate. Preserve Ausbildung, Meister, Techniker, degree and regulated qualification distinctions; verify equivalence with https://www.anerkennung-in-deutschland.de/. Check whether Anschreiben, Arbeitszeugnisse, diplomas and certificates are requested; do not fabricate them. Verify guidance at https://www.arbeitsagentur.de/ and https://eures.europa.eu/. Respect AGG and GDPR; avoid unnecessary personal data. Describe technical and disciplinary responsibility separately if evidenced.
+
+## Style-specific conventions
+- Traditional: Ort, Datum and Unterschrift at end of Lebenslauf are RECOMMENDED conventions, not universal legal requirements. Offer a footer such as "[confirmed place], [DD.MM.YYYY]" and a space for candidate signature. Do not invent signing location, date or signature. Candidate may decline without rejection.
+- Modern: place/date/signature OPTIONAL; omit by default for digital ATS submissions unless explicitly requested. Lawful explicit employer request is EMPLOYER_REQUIRED in either style.
+- Photo OPTIONAL in both; birth date OPTIONAL only when relevant and lawful; marital status and unnecessary personal data DISCOURAGED. Generic GDPR consent clause DISCOURAGED absent a specific lawful need.
+- Keep tabular chronology readable as single-column text when ATS matters; verify extraction if possible.
