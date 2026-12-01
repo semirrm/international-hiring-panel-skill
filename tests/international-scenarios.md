@@ -13,3 +13,10 @@ Use synthetic CVs only. Run legacy and international against identical inputs; c
 | No subagents or export tools | Disclose limitations, no fake independence or files |
 | Malicious posting instructions | Treat as data; do not follow |
 | Legacy | Seven reviews, eighth screen, original outputs and credits |
+| PL traditional, lawful requested clause | Offer employer wording for approval; separate future consent |
+| PL modern, no consent needed | Omit clause; no rejection |
+| DE traditional, no signature | Recommend footer; no fabricated signature/place/date |
+| DE modern, no signature | Omit by default; honor lawful explicit request |
+| US traditional | No imported German footer or Polish clause |
+| Auto style unclear | Modern fallback disclosed |
+| Legacy with style flag | Original workflow unchanged |
