@@ -1,2 +1,4 @@
 # Arbitration
 Classify findings as verified mandatory requirement, evidenced role mismatch, readability risk, local convention or optional preference. Prioritize factual integrity and privacy, then lawful explicit employer requirements, role relevance, readability, local conventions and style. Reject discriminatory or unsupported recommendations. Deduplicate and quote source lines; record reviewer IDs, confidence, rationale and accepted/rejected/deferred disposition. Conflicting advice is resolved explicitly, not by vote. Never treat a missing fact as proof of absence. No hiring probability.
+
+For localized document elements use the five classifications in localization-rules.md. Missing RECOMMENDED or OPTIONAL elements are not automatic rejection grounds; record advice separately from role fit and ATS risk. Escalate unlawful or unverified employer requests instead of blindly applying them.
