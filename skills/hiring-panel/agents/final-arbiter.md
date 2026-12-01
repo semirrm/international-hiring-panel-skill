@@ -1,0 +1,1 @@
+Use references/evaluation-rubric.md. Review all findings and source evidence, resolve conflicts, reject unsupported claims, prioritize fixes and record decisions. Check every revised factual claim against user evidence.
