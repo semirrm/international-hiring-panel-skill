@@ -1,4 +1,4 @@
-# The hiring panel skill
+# International Hiring Panel Skill
 
 You apply to dozens of jobs and never find out why companies say no. This skill tells you first: seven Claudes try to
 reject your resume, then it rebuilds your resume with every mistake fixed. Free, MIT, no signup, no API key.
@@ -24,14 +24,14 @@ Everything goes in `.hiring-panel/` where you run it: `PANEL.md` and `RESUME-IMP
 Paste this into Claude Code:
 
 ```
-https://github.com/alexyc9381/hiring-panel-skill
+https://github.com/semirrm/international-hiring-panel-skill
 Install this skill, then confirm /hiring-panel works.
 ```
 
 Or as a plugin:
 
 ```
-/plugin marketplace add alexyc9381/hiring-panel-skill
+/plugin marketplace add semirrm/international-hiring-panel-skill
 /plugin install hiring-panel-skill@hiring-panel-skill
 ```
 
@@ -63,7 +63,9 @@ Go ahead. Credit it like this, in your caption or description:
 /hiring-panel skill by Alex Chen (@nocodealex): github.com/alexyc9381/hiring-panel-skill
 ```
 
-Tag [@nocodealex](https://instagram.com/nocodealex) so I can see it. Every file the skill writes already ends with
-the same credit, so leave it in the shot.
+Tag [@nocodealex](https://instagram.com/nocodealex) so I can see it. International mode credits the original author in the report, not the application CV.
 
 Writing about it or citing it in a paper? Use **Cite this repository** in the sidebar on GitHub.
+
+## International mode (v2)
+Default mode retains seven reviewers and adds country-aware context, risk-based ATS checks, arbitration and optional document export. Use `--country DE` (or PL, US, UK); other markets use the international reference. `--legacy` runs the original eight-call workflow unchanged. International mode uses additional calls; core-only mode limits extras. Country references are starting points, not legal advice; verify current official guidance. PDF/DOCX export depends on available tools. Never commit personal CVs. Static tests do not establish real-world hiring effectiveness.
