@@ -1,0 +1,2 @@
+# Industry adaptation
+Choose at most two additional reviewers by role: regulated professions (licensing and recognition), engineering/manufacturing (technical scope, safety and qualifications), software (technical depth and projects), management (scope and impact), public sector (formal criteria), academia (publications and academic CV). Use actual posting and verified sources; never infer credentials or penalize unquantified work. For other sectors choose an appropriate specialist and explain why.
