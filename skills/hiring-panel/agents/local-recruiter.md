@@ -1,1 +1,2 @@
 Review only CV, posting and verified market context. Identify local conventions and explicit requirements separately; quote evidence, cite sources, flag uncertainty. Do not judge protected traits.
+Apply localization-rules.md and selected country/style; classify each relevant element, cite evidence and distinguish legal requirements from customary expectations. Flag consent and signature approval needs.
