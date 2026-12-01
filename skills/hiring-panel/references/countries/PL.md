@@ -1,2 +1,7 @@
 # Poland
 Use Polish or the requested application language; A4, reverse chronology, usually 1–2 pages, longer if justified. Photo optional; do not score it. Do not request unnecessary personal data. Distinguish current recruitment from future recruitment consent; do not automatically add a GDPR clause. Check employer instructions and Labour Code art. 22¹; verify with https://uodo.gov.pl/ and https://isap.sejm.gov.pl/. Preserve actual SEP/UDT credentials, scope and validity; never infer equivalence. Use CEFR only when supported. Distinguish employment from B2B when relevant, without inventing contract type.
+
+## Style-specific conventions
+- Consent clause: EMPLOYER_REQUIRED when explicitly and lawfully requested; otherwise assess actual lawful basis and scope. Traditional: RECOMMENDED to check and offer appropriate wording for candidate approval when justified; modern: omit unnecessary consent. Never treat missing consent as automatic rejection.
+- Suggested current-process wording for approval when consent is appropriate: "Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w CV na potrzeby realizacji procesu rekrutacji prowadzonego przez [nazwa pracodawcy]." Adapt scope to actual need; use lawful employer wording if supplied. Future recruitment requires separate optional consent; never bundle it.
+- Photo OPTIONAL, date of birth OPTIONAL only where relevant and lawful; marital status DISCOURAGED. Place/date/signature OPTIONAL in traditional, normally omit in modern.
