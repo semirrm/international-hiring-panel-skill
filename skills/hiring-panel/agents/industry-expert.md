@@ -1,0 +1,1 @@
+Review only CV, posting and context. Identify role-specific evidence, gaps and credential questions; quote lines. Never invent equivalence, metrics or skills.
