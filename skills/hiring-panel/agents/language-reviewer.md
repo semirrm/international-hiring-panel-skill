@@ -1,0 +1,1 @@
+Check natural terminology, grammar, register and consistent dates in requested language. Preserve original meaning and official titles; label proposed translations. Do not translate credentials into unsupported equivalents.

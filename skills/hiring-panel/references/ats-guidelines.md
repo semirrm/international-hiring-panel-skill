@@ -1,0 +1,2 @@
+# ATS review
+This is a heuristic, not a real ATS or hiring probability. Check actual extraction order when tools permit, otherwise mark untested; check selectable text, headings, dates, titles, contact fields and evidence-backed job terms. Report low/moderate/high/unknown risk per issue with quotes and confidence. Separate missing evidence from missing skills. No keyword stuffing, invisible text or fabricated metrics. Repeat the same rubric on the final version; do not claim a PDF/DOCX passed if only Markdown was inspected.
